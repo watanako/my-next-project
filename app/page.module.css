@@ -46,16 +46,19 @@
 .newsTitle {
   font-size: 1.5rem;
 }
+
 .newsLink {
   position: absolute;
   right: -40px;
   bottom: -40px;
 }
 
+
+
 @media (max-width: 1000px) {
-    .news {
-        width: calc(100% - 160px);
-    }
+  .news {
+    width: calc(100% -160px);
+  }
 }
 
 @media (max-width: 640px) {
@@ -68,7 +71,6 @@
   }
 
   .description {
-    text-align: center;
     font-size: 0.9rem;
     text-align: left;
   }
